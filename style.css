@@ -101,6 +101,7 @@ main.legal { padding: 48px 0 72px; }
 .legal h2 { font-size: 22px; margin: 36px 0 8px; display: flex; align-items: center; gap: 10px; }
 .legal h2::before { content: ""; width: 6px; height: 22px; background: var(--brand); border-radius: 3px; flex: none; }
 .legal p, .legal li { color: var(--ink); }
+.legal h3 { font-size: 18px; margin: 24px 0 6px; color: var(--brand-dark); }
 .legal code { background: #ffe9dc; color: var(--brand-dark); padding: 2px 7px; border-radius: 6px; font-size: 0.9em; }
 .meta { color: var(--muted); font-size: 14px; }
 .lang { display: inline-flex; gap: 4px; background: var(--surface-2); border-radius: 999px; padding: 4px; margin-bottom: 24px; }

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header>
@@ -58,6 +58,14 @@
       </ul>
       <p>We do <strong>not</strong> sell your data, use it for advertising, share it with data brokers, or use it to train AI models.</p>
 
+      <h3 id="ai">AI Transparency Statement</h3>
+      <p>Titan Coach uses an artificial intelligence system, the Claude large language model by Anthropic PBC, to write coaching replies, run comments, morning briefings and training plans. For each request the AI receives a summary of your recent workouts, sleep, HRV, resting heart rate, training load and your chat messages. It uses them only to generate the reply for you. Alerts about your data (for example, low HRV) are calculated by simple rules, without AI.</p>
+      <ul>
+        <li><strong>Explicit consent.</strong> Before your watch data is processed by AI, the bot asks you to confirm your consent with a button. We do not process your data with AI without it.</li>
+        <li><strong>No training.</strong> Neither we nor Anthropic use your data, including Garmin data and conversations, to train, evaluate or improve AI models. Under Anthropic's commercial API terms, inputs and outputs are not used for model training.</li>
+        <li><strong>Withdraw at any time.</strong> Send <code>/stop</code> to the bot or disconnect Titan Coach in Garmin Connect. AI processing stops immediately and your data is deleted.</li>
+      </ul>
+
       <h2>4. Service providers</h2>
       <p>We use the following providers to run Titan Coach. Each one processes data only on our behalf and only as needed to provide its service.</p>
       <div class="table-scroll">
@@ -88,7 +96,7 @@
       <ul>
         <li><strong>Delete</strong> all your data at any time by sending <code>/stop</code> to the bot.</li>
         <li><strong>Withdraw consent</strong> by disconnecting Titan Coach in your Garmin Connect or Intervals.icu settings.</li>
-        <li><strong>Get a copy</strong> of your data, or ask us to <strong>correct</strong> it, by emailing us.</li>
+        <li><strong>Access or export</strong> a copy of your data in a machine-readable format (JSON), or ask us to <strong>correct</strong> it, by emailing us.</li>
         <li><strong>Complain</strong> to a data protection authority. In Ukraine this is the Ukrainian Parliament Commissioner for Human Rights. In the EU, it is the supervisory authority of your country.</li>
       </ul>
       <p>We reply to requests within 30 days.</p>
@@ -136,6 +144,14 @@
       </ul>
       <p>Ми <strong>не</strong> продаємо дані, не використовуємо їх для реклами, не передаємо брокерам даних і не навчаємо на них моделі штучного інтелекту.</p>
 
+      <h3>Заява про використання штучного інтелекту</h3>
+      <p>Titan Coach використовує систему штучного інтелекту, велику мовну модель Claude від Anthropic PBC. Вона пише відповіді тренера, коментарі до пробіжок, ранкові звіти й плани тренувань. Для кожного запиту модель отримує зведення ваших останніх тренувань, сну, HRV, пульсу спокою, навантаження та ваші повідомлення в чаті. Ці дані використовуються лише для відповіді вам. Сповіщення про зміни в даних (наприклад, низький HRV) рахуються простими правилами, без AI.</p>
+      <ul>
+        <li><strong>Явна згода.</strong> Перш ніж дані з годинника обробить AI, бот просить підтвердити згоду кнопкою. Без цього ми не обробляємо ваші дані за допомогою AI.</li>
+        <li><strong>Без навчання.</strong> Ні ми, ні Anthropic не використовуємо ваші дані, зокрема дані Garmin і розмови, для навчання, оцінювання чи покращення моделей AI. За комерційними умовами API Anthropic запити й відповіді не використовуються для навчання моделей.</li>
+        <li><strong>Відкликати будь-коли.</strong> Надішліть <code>/stop</code> боту або відключіть Titan Coach у Garmin Connect. Обробка AI припиняється одразу, а дані видаляються.</li>
+      </ul>
+
       <h2>4. Постачальники послуг</h2>
       <ul>
         <li><strong>Supabase</strong> (сервери AWS у Франкфурті, ЄС): база даних, серверні функції, зашифроване зберігання доступів.</li>
@@ -156,7 +172,7 @@
       <ul>
         <li>Видалити всі дані будь-коли: команда <code>/stop</code> у боті.</li>
         <li>Відкликати згоду: відключіть Titan Coach у налаштуваннях Garmin Connect або Intervals.icu.</li>
-        <li>Отримати копію даних або виправити їх: напишіть нам на пошту.</li>
+        <li>Отримати або експортувати копію даних у машинозчитуваному форматі (JSON) чи виправити їх: напишіть нам на пошту.</li>
         <li>Поскаржитися до Уповноваженого Верховної Ради України з прав людини або до наглядового органу з захисту даних у вашій країні ЄС.</li>
       </ul>
       <p>Ми відповідаємо на запити протягом 30 днів.</p>
