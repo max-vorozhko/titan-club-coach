@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Titan Coach</title>
+  <meta name="description" content="How Titan Coach collects, uses, stores and deletes your data.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="./">Titan Coach</a>
+    <nav><a href="privacy.html">Privacy</a><a href="./#contact">Contact</a></nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="lang"><a href="#en">English</a> · <a href="#uk">Українська</a></p>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: 30 November 2026</p>
+
+      <p>This policy explains how Titan Coach ("we", "us") processes personal data when you use the Titan Coach Telegram bot (<a href="https://t.me/titan_rivne_bot">@titan_rivne_bot</a>) and related services.</p>
+
+      <h2>1. Who we are</h2>
+      <p>The data controller is Maksym Vorozhko (FOP Vorozhko Maksym Serhiiovych), a sole proprietor (FOP) registered in Ukraine, 23 Popovycha St., apt. 6, Rivne, Rivne Oblast, 33001, Ukraine.<br>
+      Contact for any privacy question: <a href="mailto:max.vorozhko@gmail.com">max.vorozhko@gmail.com</a>.</p>
+
+      <h2>2. What data we process</h2>
+      <div class="table-scroll">
+      <table>
+        <tr><th>Category</th><th>Examples</th><th>Source</th></tr>
+        <tr><td>Account data</td><td>Telegram chat ID, first and last name, username</td><td>Telegram</td></tr>
+        <tr><td>Activity data</td><td>Workouts: type, date and time, distance, duration, pace, heart rate, elevation, cadence, training load, heart-rate zones, GPS route</td><td>Your connected watch account (Garmin Connect, or Intervals.icu)</td></tr>
+        <tr><td>Health and wellness data</td><td>Sleep duration, heart-rate variability (HRV), resting heart rate, fitness and fatigue metrics</td><td>Your connected watch account</td></tr>
+        <tr><td>Training data</td><td>Your goal, race date, max and threshold heart rate, planned workouts, reply-style settings</td><td>You, in the chat</td></tr>
+        <tr><td>Conversation data</td><td>Messages you send to the coach and the coach's replies</td><td>You, in the chat</td></tr>
+        <tr><td>Access credentials</td><td>OAuth tokens or the API key that let us read your watch data</td><td>You, when you connect your account</td></tr>
+      </table>
+      </div>
+      <p>Health and wellness data is sensitive. We process it only because you connect your account and ask us to coach you, and you can withdraw this consent at any time (see section 7).</p>
+
+      <h2>3. How we use the data</h2>
+      <ul>
+        <li>To analyse your workouts and recovery and send you run reports, charts and morning briefings.</li>
+        <li>To generate training plans and, when you ask for it, send planned workouts to your watch calendar.</li>
+        <li>To notify you about notable changes in your data (for example, low HRV or a sharp rise in training load).</li>
+        <li>To answer your questions in the chat.</li>
+        <li>To operate, secure and debug the service.</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your data, use it for advertising, share it with data brokers, or use it to train AI models.</p>
+
+      <h2>4. Service providers</h2>
+      <p>We use the following providers to run Titan Coach. Each one processes data only on our behalf and only as needed to provide its service.</p>
+      <div class="table-scroll">
+      <table>
+        <tr><th>Provider</th><th>Purpose</th><th>Data</th></tr>
+        <tr><td>Supabase Inc. (hosted on AWS, Frankfurt, EU)</td><td>Database, server functions, encrypted storage of access credentials</td><td>All data listed in section 2</td></tr>
+        <tr><td>Anthropic PBC (Claude API)</td><td>AI model that writes coaching replies, plans and comments</td><td>Your profile, recent workouts, wellness data and the current conversation, sent per request. Under Anthropic's commercial terms, API data is not used to train their models.</td></tr>
+        <tr><td>Telegram</td><td>Delivering messages between you and the bot</td><td>Messages, charts and reports sent in the chat</td></tr>
+        <tr><td>Mapbox Inc.</td><td>Drawing the route map image for a run report</td><td>The GPS route of that workout, without your name or other identifiers</td></tr>
+        <tr><td>Intervals.icu</td><td>Currently used to import watch data and to deliver planned workouts to your watch, if you connect it</td><td>Activity, wellness and planned workout data</td></tr>
+        <tr><td>Garmin Ltd.</td><td>Source of watch data and destination of planned workouts, if you connect Garmin Connect</td><td>Data you authorise in Garmin Connect</td></tr>
+      </table>
+      </div>
+
+      <h2>5. Where data is stored and how it is protected</h2>
+      <ul>
+        <li>Data is stored in the European Union (Frankfurt, Germany).</li>
+        <li>All connections use TLS encryption.</li>
+        <li>Access credentials for your watch account are encrypted at rest.</li>
+        <li>The database is closed to public access. Only the bot's server functions can read it.</li>
+      </ul>
+
+      <h2>6. How long we keep data</h2>
+      <p>We keep your data while your account is active. When you delete your account with <code>/stop</code>, or disconnect Titan Coach from your Garmin account, we delete your activity, health, training and conversation data and your access credentials. This happens immediately for <code>/stop</code> and within 30 days after a disconnection. Backups are overwritten within a further 30 days.</p>
+
+      <h2>7. Your rights</h2>
+      <p>You can:</p>
+      <ul>
+        <li><strong>Delete</strong> all your data at any time by sending <code>/stop</code> to the bot.</li>
+        <li><strong>Withdraw consent</strong> by disconnecting Titan Coach in your Garmin Connect or Intervals.icu settings.</li>
+        <li><strong>Get a copy</strong> of your data, or ask us to <strong>correct</strong> it, by emailing us.</li>
+        <li><strong>Complain</strong> to a data protection authority. In Ukraine this is the Ukrainian Parliament Commissioner for Human Rights. In the EU, it is the supervisory authority of your country.</li>
+      </ul>
+      <p>We reply to requests within 30 days.</p>
+
+      <h2>8. Children</h2>
+      <p>Titan Coach is not intended for people under 16, and we do not knowingly collect their data.</p>
+
+      <h2>9. Not medical advice</h2>
+      <p>Titan Coach gives training guidance, not medical advice. If you have pain, an injury or worrying symptoms, see a doctor.</p>
+
+      <h2>10. Changes</h2>
+      <p>We will post any change to this policy on this page and update the effective date. If the change is significant, we will also tell you in the bot.</p>
+    </section>
+
+    <hr style="border:0;border-top:1px solid var(--line);margin:56px 0">
+
+    <section id="uk" lang="uk">
+      <h1>Політика конфіденційності</h1>
+      <p class="meta">Набирає чинності: 30 листопада 2026 року</p>
+
+      <p>Ця політика пояснює, як Titan Coach обробляє персональні дані, коли ви користуєтеся Telegram-ботом Titan Coach (<a href="https://t.me/titan_rivne_bot">@titan_rivne_bot</a>).</p>
+
+      <h2>1. Хто ми</h2>
+      <p>Володілець даних: ФОП Ворожко Максим Сергійович, фізична особа-підприємець, зареєстрована в Україні, 33001, Україна, Рівненська обл., м. Рівне, вул. Поповича, 23, кв. 6.<br>
+      З питань щодо даних: <a href="mailto:max.vorozhko@gmail.com">max.vorozhko@gmail.com</a>.</p>
+
+      <h2>2. Які дані ми обробляємо</h2>
+      <ul>
+        <li><strong>Дані акаунта:</strong> ID чату в Telegram, ім'я, прізвище, username.</li>
+        <li><strong>Тренування:</strong> тип, дата, дистанція, тривалість, темп, пульс, набір висоти, каденс, навантаження, пульсові зони, GPS-маршрут. Джерело: підключений акаунт годинника (Garmin Connect або Intervals.icu).</li>
+        <li><strong>Здоров'я та відновлення:</strong> сон, варіабельність пульсу (HRV), пульс спокою, показники форми і втоми.</li>
+        <li><strong>Дані про тренування від вас:</strong> ціль, дата старту, максимальний і пороговий пульс, план тренувань, налаштування стилю відповідей.</li>
+        <li><strong>Листування:</strong> ваші повідомлення тренеру та його відповіді.</li>
+        <li><strong>Доступи:</strong> OAuth-токени або API-ключ для читання даних з годинника.</li>
+      </ul>
+      <p>Дані про здоров'я є чутливими. Ми обробляємо їх лише тому, що ви самі підключаєте акаунт і просите вас тренувати. Цю згоду можна відкликати будь-коли (розділ 7).</p>
+
+      <h2>3. Навіщо ми використовуємо дані</h2>
+      <ul>
+        <li>Щоб аналізувати ваші тренування і відновлення та надсилати репортажі, графіки й ранкові звіти.</li>
+        <li>Щоб складати план тренувань і на ваш запит надсилати тренування в календар годинника.</li>
+        <li>Щоб попереджати про важливі зміни, наприклад низький HRV чи різкий ріст навантаження.</li>
+        <li>Щоб відповідати на ваші запитання в чаті.</li>
+        <li>Щоб сервіс працював, був захищений і щоб ми могли виправляти помилки.</li>
+      </ul>
+      <p>Ми <strong>не</strong> продаємо дані, не використовуємо їх для реклами, не передаємо брокерам даних і не навчаємо на них моделі штучного інтелекту.</p>
+
+      <h2>4. Постачальники послуг</h2>
+      <ul>
+        <li><strong>Supabase</strong> (сервери AWS у Франкфурті, ЄС): база даних, серверні функції, зашифроване зберігання доступів.</li>
+        <li><strong>Anthropic</strong> (Claude API): модель штучного інтелекту, яка пише відповіді, плани й коментарі. Для кожного запиту передаються ваш профіль, недавні тренування, дані про відновлення і поточна розмова. За комерційними умовами Anthropic дані з API не використовуються для навчання моделей.</li>
+        <li><strong>Telegram:</strong> доставка повідомлень.</li>
+        <li><strong>Mapbox:</strong> малює карту маршруту для репортажу. Отримує лише GPS-трек, без вашого імені.</li>
+        <li><strong>Intervals.icu:</strong> зараз використовується для імпорту даних з годинника і передачі запланованих тренувань на годинник, якщо ви його підключили.</li>
+        <li><strong>Garmin:</strong> джерело даних з годинника і отримувач запланованих тренувань, якщо ви підключили Garmin Connect.</li>
+      </ul>
+
+      <h2>5. Де зберігаються дані і як захищені</h2>
+      <p>Дані зберігаються в Європейському Союзі (Франкфурт, Німеччина). Усі з'єднання шифруються (TLS). Доступи до акаунта годинника зберігаються зашифрованими. База даних закрита для публічного доступу, читати її можуть лише серверні функції бота.</p>
+
+      <h2>6. Скільки зберігаємо</h2>
+      <p>Поки ваш акаунт активний. Після команди <code>/stop</code> дані видаляються одразу. Якщо ви відключите Titan Coach в акаунті Garmin, дані буде видалено протягом 30 днів. Резервні копії перезаписуються ще протягом 30 днів.</p>
+
+      <h2>7. Ваші права</h2>
+      <ul>
+        <li>Видалити всі дані будь-коли: команда <code>/stop</code> у боті.</li>
+        <li>Відкликати згоду: відключіть Titan Coach у налаштуваннях Garmin Connect або Intervals.icu.</li>
+        <li>Отримати копію даних або виправити їх: напишіть нам на пошту.</li>
+        <li>Поскаржитися до Уповноваженого Верховної Ради України з прав людини або до наглядового органу з захисту даних у вашій країні ЄС.</li>
+      </ul>
+      <p>Ми відповідаємо на запити протягом 30 днів.</p>
+
+      <h2>8. Діти</h2>
+      <p>Сервіс не призначений для осіб, молодших за 16 років.</p>
+
+      <h2>9. Не медична порада</h2>
+      <p>Titan Coach дає поради щодо тренувань, а не медичні рекомендації. Якщо у вас біль, травма чи тривожні симптоми, зверніться до лікаря.</p>
+
+      <h2>10. Зміни</h2>
+      <p>Про зміни в політиці ми повідомимо на цій сторінці і оновимо дату. Про суттєві зміни повідомимо також у боті.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">© 2026 Titan Coach · <a href="./">Home</a></div>
+</footer>
+</body>
+</html>
