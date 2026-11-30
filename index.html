@@ -3,58 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Titan Coach — AI running coach in Telegram</title>
-  <meta name="description" content="Titan Coach is an AI running coach in Telegram. It analyses your workouts, sleep and recovery and builds training plans that sync to your watch.">
+  <title>Titan Coach — AI running coach by Titan Club</title>
+  <meta name="description" content="Titan Coach is an AI running coach in Telegram by Titan Club Rivne. It analyses your workouts, sleep and recovery and builds training plans that sync to your watch.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="logo" href="./">Titan Coach</a>
-    <nav><a href="privacy.html">Privacy</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="./"><img src="logo.svg" alt=""><span>Titan Coach<small>by Titan Club</small></span></a>
+    <nav><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
-<main>
-  <div class="wrap">
-    <h1>Your AI running coach, right in Telegram</h1>
-    <p class="lead">Titan Coach reads the data from your sports watch: workouts, sleep, HRV and resting heart rate. It explains what they mean and plans your next training days.</p>
-    <a class="btn" href="https://t.me/titan_rivne_bot">Open in Telegram</a>
-    <p class="meta">Currently available by invitation.</p>
 
-    <div class="features">
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Titan Club Rivne · AI Coach</div>
+    <h1>Run smarter.<br><em>Recover harder.</em></h1>
+    <p class="lead">Titan Coach is your personal AI running coach in Telegram. It reads your watch data (workouts, sleep, HRV and resting heart rate), tells you what it means and plans your next training days.</p>
+    <div class="actions">
+      <a class="btn" href="https://t.me/titan_rivne_bot">Open in Telegram →</a>
+      <span class="note">Invitation-only beta for Titan Club members</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="features">
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2>A coach that knows your data</h2>
+    <div class="grid">
       <div class="card">
-        <h3>🏃 Run reports</h3>
+        <div class="ico">🏃</div>
+        <h3>Run reports</h3>
         <p>After every run you get a route map, pace and heart-rate chart, splits, time in HR zones and a short coach comment.</p>
       </div>
       <div class="card">
-        <h3>🌅 Morning briefing</h3>
-        <p>Every morning it checks your sleep, HRV and training load, and adjusts today's workout if you haven't recovered yet.</p>
+        <div class="ico">🌅</div>
+        <h3>Morning briefing</h3>
+        <p>Every morning the coach checks your sleep, HRV and training load, and adjusts today's workout if you haven't recovered yet.</p>
       </div>
       <div class="card">
-        <h3>🗓 Plans on your watch</h3>
-        <p>Weekly training plans with structured steps (warm-up, intervals, HR zones). The workouts are sent to your watch calendar.</p>
+        <div class="ico">⌚</div>
+        <h3>Plans on your watch</h3>
+        <p>Weekly training plans with structured steps (warm-up, intervals, heart-rate zones), sent to your watch calendar.</p>
       </div>
       <div class="card">
-        <h3>🔔 Early warnings</h3>
-        <p>The bot messages you first when HRV drops, resting HR rises, load spikes or easy runs start to feel harder.</p>
+        <div class="ico">🔔</div>
+        <h3>Early warnings</h3>
+        <p>The coach messages you first when HRV drops, resting HR rises, load spikes or easy runs start to feel harder.</p>
       </div>
     </div>
-
-    <h2>How it works</h2>
-    <ol>
-      <li>You connect your watch account and authorise Titan Coach to read your activity and health data.</li>
-      <li>Titan Coach stores this data securely and uses it only to coach you.</li>
-      <li>You chat with the coach in Telegram, and you can delete all your data at any time with the <code>/stop</code> command.</li>
-    </ol>
-    <p>Read the <a href="privacy.html">Privacy Policy</a> to see exactly what data we process and why.</p>
-
-    <h2 id="contact">Contact</h2>
-    <p>Titan Coach is operated by Maksym Vorozhko (FOP Vorozhko Maksym Serhiiovych), a sole proprietor registered in Ukraine.<br>
-    Email: <a href="mailto:max.vorozhko@gmail.com">max.vorozhko@gmail.com</a></p>
   </div>
-</main>
+</section>
+
+<section class="block">
+  <div class="wrap narrow">
+    <p class="kicker">How it works</p>
+    <h2>Three steps</h2>
+    <ol class="steps">
+      <li>Connect your watch account and allow Titan Coach to read your activity and health data.</li>
+      <li>Titan Coach stores this data securely and uses it only to coach you.</li>
+      <li>Chat with the coach in Telegram. You can delete all your data at any time with the /stop command.</li>
+    </ol>
+    <p class="note" style="margin-top:24px">Read the <a href="privacy.html">Privacy Policy</a> to see exactly what data we process and why.</p>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="kicker">Contact</p>
+      <p><strong>Titan Coach</strong> is operated by Maksym Vorozhko (FOP Vorozhko Maksym Serhiiovych), a sole proprietor registered in Ukraine.</p>
+      <p>Email: <a href="mailto:max.vorozhko@gmail.com">max.vorozhko@gmail.com</a></p>
+    </div>
+    <a class="btn" href="https://www.instagram.com/titan.club.rivne/">Titan Club on Instagram</a>
+  </div>
+</section>
+
 <footer>
-  <div class="wrap">© 2026 Titan Coach · <a href="privacy.html">Privacy Policy</a></div>
+  <div class="wrap"><span>© 2026 Titan Club · Titan Coach</span><span><a href="privacy.html">Privacy Policy</a></span></div>
 </footer>
 </body>
 </html>
