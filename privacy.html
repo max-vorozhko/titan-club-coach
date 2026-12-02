@@ -43,6 +43,7 @@
         <tr><td>Health and wellness data</td><td>Sleep duration, heart-rate variability (HRV), resting heart rate, fitness and fatigue metrics</td><td>Your connected watch account</td></tr>
         <tr><td>Training data</td><td>Your goal, race date, max and threshold heart rate, planned workouts, reply-style settings</td><td>You, in the chat</td></tr>
         <tr><td>Conversation data</td><td>Messages you send to the coach and the coach's replies</td><td>You, in the chat</td></tr>
+        <tr><td>Usage data</td><td>Which bot commands and buttons you use and when (not the text of your messages), the time of your last visit, and the number and cost of AI requests made for you</td><td>Recorded automatically by the bot</td></tr>
         <tr><td>Access credentials</td><td>OAuth tokens or the API key that let us read your watch data</td><td>You, when you connect your account</td></tr>
       </table>
       </div>
@@ -89,7 +90,7 @@
       </ul>
 
       <h2>6. How long we keep data</h2>
-      <p>We keep your data while your account is active. When you delete your account with <code>/stop</code>, or disconnect Titan Coach from your Garmin account, we delete your activity, health, training and conversation data and your access credentials. This happens immediately for <code>/stop</code> and within 30 days after a disconnection. Backups are overwritten within a further 30 days.</p>
+      <p>We keep your data while your account is active. When you delete your account with <code>/stop</code>, or disconnect Titan Coach from your Garmin account, we delete your activity, health, training and conversation data and your access credentials. This happens immediately for <code>/stop</code> and within 30 days after a disconnection. Backups are overwritten within a further 30 days. The log of commands and buttons is kept for at most 90 days.</p>
 
       <h2>7. Your rights</h2>
       <p>You can:</p>
@@ -130,6 +131,7 @@
         <li><strong>Здоров'я та відновлення:</strong> сон, варіабельність пульсу (HRV), пульс спокою, показники форми і втоми.</li>
         <li><strong>Дані про тренування від вас:</strong> ціль, дата старту, максимальний і пороговий пульс, план тренувань, налаштування стилю відповідей.</li>
         <li><strong>Листування:</strong> ваші повідомлення тренеру та його відповіді.</li>
+        <li><strong>Дані про використання:</strong> які команди й кнопки бота ви натискаєте і коли (без тексту повідомлень), час останнього візиту, кількість і вартість запитів до AI для вас. Ми використовуємо їх, щоб розуміти, що в боті корисне, і знаходити проблеми.</li>
         <li><strong>Доступи:</strong> OAuth-токени або API-ключ для читання даних з годинника.</li>
       </ul>
       <p>Дані про здоров'я є чутливими. Ми обробляємо їх лише тому, що ви самі підключаєте акаунт і просите вас тренувати. Цю згоду можна відкликати будь-коли (розділ 7).</p>
@@ -166,7 +168,7 @@
       <p>Дані зберігаються в Європейському Союзі (Франкфурт, Німеччина). Усі з'єднання шифруються (TLS). Доступи до акаунта годинника зберігаються зашифрованими. База даних закрита для публічного доступу, читати її можуть лише серверні функції бота.</p>
 
       <h2>6. Скільки зберігаємо</h2>
-      <p>Поки ваш акаунт активний. Після команди <code>/stop</code> дані видаляються одразу. Якщо ви відключите Titan Coach в акаунті Garmin, дані буде видалено протягом 30 днів. Резервні копії перезаписуються ще протягом 30 днів.</p>
+      <p>Поки ваш акаунт активний. Після команди <code>/stop</code> дані видаляються одразу. Якщо ви відключите Titan Coach в акаунті Garmin, дані буде видалено протягом 30 днів. Резервні копії перезаписуються ще протягом 30 днів. Журнал команд і кнопок зберігається не довше 90 днів.</p>
 
       <h2>7. Ваші права</h2>
       <ul>
